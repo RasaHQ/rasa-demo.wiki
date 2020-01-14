@@ -1,3 +1,11 @@
+Table of Contents
+=================
+
+   * [About](#about)
+   * [Github Actions](#github-actions)
+   * [Build Steps](#build-steps)
+      * [Lint Testing](#lint-testing)
+
 # About
 This section will go over the Continuous Integration/Continuous Delivery(CI/CD) of Sara and the different pieces involved.
 
